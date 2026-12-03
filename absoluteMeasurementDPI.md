@@ -1,4 +1,4 @@
-# A 12pt Font Should Be The Same Size Everywhere: Time to Get Serious About Resolution Independence 
+# A 12pt Font Should Be The Same Size Everywhere: Time to Get Serious About Resolution Independence
 
 ## tl;dr
 
@@ -47,7 +47,7 @@ The real-world definitions of inches and points (1 point = 1/72<sup>nd</sup> inc
 
 Computer hardware and software people could never figure out a reliable way to communicate the diagonal display size. It was just easier for the hardware and software to communicate the screen resolution and just punt on factoring in how packed the pixels were when rendering computer graphics. There was never commitment by the computer industry to deliver display output that matched real-world measurements.
 
-## "Told You So" - An Old Rant About Resolution Independent Computer Graphics 
+## "Told You So" - An Old Rant About Resolution Independent Computer Graphics
 
 The old argument is this: When [rasterizing](http://en.wikipedia.org/wiki/Rasterisation) computer graphics, the only sane APIs are those which faithfully support real-world measurements such as inches or millimeters. This argument for [resolution independence](http://en.wikipedia.org/wiki/Resolution_independence) has been around for a long time:
 
@@ -55,7 +55,7 @@ The old argument is this: When [rasterizing](http://en.wikipedia.org/wiki/Raster
 
 * 1982 for PostScript which used real-world measurements by specifying a point to be 1/72<sup>nd</sup> of an inch.
 
-* 1987 for [DisplayPostscript](http://en.wikipedia.org/wiki/Display_PostScript) which unified an imaging model between printing and displaying to a screen. 
+* 1987 for [DisplayPostscript](http://en.wikipedia.org/wiki/Display_PostScript) which unified an imaging model between printing and displaying to a screen.
 
 The advent of mass-market high density (&ge;160 Pixels Per Inch (PPI)) displays today has made designing user interfaces that work consistently across them a challenge. Add the fact that many of those displays are touch-enabled, then the argument to faithfully support real-world measurements in graphics APIs becomes even more compelling.
 
@@ -67,7 +67,7 @@ A number of unnatural metrics for computer graphics to account for different dis
 
 * [Android density-independent pixel (dp)](http://developer.android.com/guide/practices/screens_support.html)
 
-Both approaches above do not specify dimensions that map reliably to measurable units that humans can touch and see. 
+Both approaches above do not specify dimensions that map reliably to measurable units that humans can touch and see.
 
 ## We Need To Fix This Now
 
@@ -83,7 +83,7 @@ Expedient Excuses:
 
 * Too many different kinds of displays.
 
-    Start implementing resolution independent graphics with displays that are 100 PPI or higher. (Prediction: in 5 years all new mobile handsets will have > 160 PPI screens.)   
+    Start implementing resolution independent graphics with displays that are 100 PPI or higher. (Prediction: in 5 years all new mobile handsets will have > 160 PPI screens.)
 
 * Font-hinting gets thrown under a bus.
 
@@ -92,8 +92,8 @@ Expedient Excuses:
 * Getting vendor consensus on specifications is too hard.
 
     You have to start somewhere, sometime. Having the hardware and software development community to understand that we can fix this problem *now* is a good place to start.
-        
-    
+
+
 ## It's Not Too Late
 
 Resolution independent graphics is a solved problem. My appeal is to software and hardware developers to ensure that a 12 point font will be rendered the same size everywhere, regardless of screen size and density. With high PPI displays we can deprecate the practice of using pixels to describe dimension. Solve this and then we can really have the fancy things we're seeing people imagine in the movies.
@@ -104,18 +104,17 @@ I'm writing this in the middle of July 2012. Where will this argument be in anot
 
 ## Links
 
-[Pixels Per Inch (PPI) Calculator](http://members.ping.de/~sven/dpi.html)
+[Pixels Per Inch PPI Calculator](https://www.calculatorsoup.com/calculators/technology/ppi-calculator.php)
 
 ## Acknowledgments
 
 Thanks as follows:
 
-* Erica Sadun [@ericasadun](https://twitter.com/ericasadun) for encouraging me to write this.
+* Erica Sadun [@ericasadun](https://github.com/erica) for encouraging me to write this.
 
-* Matt Conway [@ConwayMatt](https://twitter.com/ConwayMatt) for bouncing his informed thoughts on this matter.
+* Matt Conway for bouncing his informed thoughts on this matter.
 
 * Randy Pausch for his long-ago Computer Graphics lecture on scan conversion and his offhand remark that "PostScript got this right" when discussing resolution independence.
-
 
 ## Discuss
 
@@ -125,3 +124,7 @@ Apparently this post has struck a nerve on both Hacker News and Reddit. Here are
 
 * [Reddit Discussion](http://www.reddit.com/r/programming/comments/wi5r6/12pt_should_be_the_same_everywhere/)
 
+
+## Addendum
+
+- Dec 3, 2026: Updated stale links.
